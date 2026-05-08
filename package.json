@@ -1,0 +1,41 @@
+{
+  "name": "devtimetracker",
+  "version": "1.0.0",
+  "description": "AI驱动的智能开发时间追踪与分析工具",
+  "main": "index.js",
+  "scripts": {
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "build": "tauri build",
+    "build:windows": "tauri build --target x86_64-pc-windows-msvc",
+    "build:macos": "tauri build --target x86_64-apple-darwin",
+    "build:linux": "tauri build --target x86_64-unknown-linux-gnu",
+    "dev": "tauri dev",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": [
+    "timetracker",
+    "productivity",
+    "developer-tools",
+    "ai",
+    "time-tracking",
+    "desktop-app"
+  ],
+  "author": "DevTimeTracker Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.0"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^1.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/DevTimeTracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/DevTimeTracker/issues"
+  },
+  "homepage": "https://github.com/yourusername/DevTimeTracker#readme"
+}
